@@ -1,0 +1,14 @@
+/home/izaya/Desktop/CKY/WriteLine/bin/Debug/net8.0/WriteLine
+/home/izaya/Desktop/CKY/WriteLine/bin/Debug/net8.0/WriteLine.deps.json
+/home/izaya/Desktop/CKY/WriteLine/bin/Debug/net8.0/WriteLine.runtimeconfig.json
+/home/izaya/Desktop/CKY/WriteLine/bin/Debug/net8.0/WriteLine.dll
+/home/izaya/Desktop/CKY/WriteLine/bin/Debug/net8.0/WriteLine.pdb
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.GeneratedMSBuildEditorConfig.editorconfig
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.AssemblyInfoInputs.cache
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.AssemblyInfo.cs
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.csproj.CoreCompileInputs.cache
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.dll
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/refint/WriteLine.dll
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.pdb
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/WriteLine.genruntimeconfig.cache
+/home/izaya/Desktop/CKY/WriteLine/obj/Debug/net8.0/ref/WriteLine.dll
